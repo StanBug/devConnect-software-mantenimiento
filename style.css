@@ -128,3 +128,7 @@ footer {
     margin-top: 10px;
     color: #555;
 }
+.plan p:last-child {
+    color: #2563eb;
+    font-weight: bold;
+}
