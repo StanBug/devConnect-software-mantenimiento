@@ -118,3 +118,9 @@ footer {
     text-align: center;
     padding: 20px;
 }
+.card span {
+    display: inline-block;
+    margin-top: 10px;
+    color: #f59e0b;
+    font-weight: bold;
+}
