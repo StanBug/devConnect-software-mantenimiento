@@ -1,0 +1,3 @@
+[submodule "actividad-web"]
+	path = actividad-web
+	url = https://github.com/Roxxana-creator/actividad-web.git
